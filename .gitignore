@@ -1,0 +1,40 @@
+# Build output.
+# These are anchored to the repo root on purpose: unanchored, `Makefile`,
+# `*.sln` and `*.vcxproj` would also match upstream files shipped inside
+# external/src/imgui and external/src/stb, which are committed pristine.
+/build/
+/build*/
+/cmake-build-*/
+/CMakeCache.txt
+/CMakeFiles/
+/cmake_install.cmake
+/Makefile
+/*.sln
+/*.vcxproj
+/*.vcxproj.*
+
+# Instructor-provided reference binaries
+/sample_solution/
+
+# Local CMake overrides (included OPTIONAL by CMakeLists.txt)
+/CMakeCustomLists.txt
+/CMakePersonalLists.txt
+
+# Runtime-generated config
+imgui.ini
+.env
+
+# gloo.cfg is deliberately NOT ignored: it is a zero-byte marker file that the
+# executable walks up the directory tree to find in order to locate the project
+# root. Removing it breaks every run. See gloo/utils.cpp GetProjectRootDir().
+
+# Render output
+/out*.png
+/06.png
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
