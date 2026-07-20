@@ -8,10 +8,6 @@ reflection to a configurable bounce depth. Meshes are intersected through an
 octree built over their triangles, and rays that escape the scene sample a
 cube-map environment.
 
-The work demonstrates the analytic geometry of ray–primitive intersection, the
-coordinate-space discipline that instanced scene graphs demand, and the
-numerical care that keeps a recursive tracer free of self-intersection artifacts.
-
 ## Attribution
 
 This project began from course-provided starter code. The table below is at the
@@ -26,13 +22,8 @@ file level and reflects what I actually wrote.
 | `Illuminator.cpp` — the point-light branch (the directional branch is provided) | `Ray.hpp`, `HitRecord.hpp`, `CameraSpec.hpp`, `TracingComponent.hpp`, `HittableBase.hpp`, `Tracer.hpp`, and the Plane/Sphere/Triangle headers |
 | `PerspectiveCamera.hpp` — `GenerateRay()` | `gloo/` — the entire scene-graph / rendering framework (69 files) |
 
-To be explicit about one thing the repository name might otherwise imply: **the
-octree is provided code, not mine.** My contribution is the tracer that queries
-it. Provided code is reproduced here only as the context needed to make my own
+Provided code is reproduced here only as the context needed to make my own
 code readable.
-
-Third-party dependencies under `external/` are vendored upstream sources and are
-not my work either; see [Building](#building).
 
 ## Implementation notes
 
